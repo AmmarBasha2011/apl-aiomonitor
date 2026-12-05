@@ -1,0 +1,20 @@
+{
+  "name": "aiomonitor",
+  "package": "aiomonitor",
+  "version": "1.0.0",
+  "title": "مكتبة aiomonitor — مكتبة aiomonitor للغة APL للغة APL",
+  "description": "مكتبة aiomonitor للغة APL. كلمات عربية للغة APL تلف حزمة aiomonitor.",
+  "entry": "aiomonitor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiomonitor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiomonitor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiomonitor"
+}
