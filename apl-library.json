@@ -3,7 +3,7 @@
  "package": "aiomonitor",
  "version": "1.0.0",
  "title": "مكتبة aiomonitor للغة APL",
- "description": "مكتبة aiomonitor للغة APL. كلمات عربية للغة APL تلف حزمة aiomonitor.",
+ "description": "مراقبة تطبيقات asyncio بأسماء عربية: عرض المهام المعلقة وإطاراتها، وفتح REPL.",
  "entry": "aiomonitor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
